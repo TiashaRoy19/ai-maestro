@@ -1,0 +1,153 @@
+:root {
+    --bg: #091018;
+    --panel: #111827;
+    --line: rgba(255,255,255,0.12);
+    --text: #f8fafc;
+    --muted: #a7b0c0;
+    --teal: #2dd4bf;
+    --rose: #fb7185;
+    --gold: #fbbf24;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Inter, Arial, sans-serif;
+    color: var(--text);
+    background:
+        linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px),
+        var(--bg);
+    background-size: 42px 42px;
+}
+
+.app-shell {
+    width: min(1080px, calc(100% - 32px));
+    margin: 0 auto;
+    padding: 56px 0;
+}
+
+.hero {
+    max-width: 780px;
+    margin-bottom: 32px;
+}
+
+.eyebrow {
+    color: var(--teal);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+h1 {
+    font-size: clamp(2.4rem, 6vw, 4.8rem);
+    line-height: 1;
+    margin: 0 0 18px;
+}
+
+p {
+    color: var(--muted);
+}
+
+.dashboard {
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: rgba(17, 24, 39, 0.82);
+    padding: 28px;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+    margin-bottom: 22px;
+}
+
+.stats div {
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 18px;
+}
+
+.stats span {
+    display: block;
+    font-size: 2rem;
+    font-weight: 900;
+}
+
+.stats small {
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+.instrument-selector {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+button {
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 13px 18px;
+    background: transparent;
+    color: var(--text);
+    font-weight: 800;
+    cursor: pointer;
+}
+
+button.active,
+#practiceBtn {
+    border-color: transparent;
+    background: linear-gradient(135deg, var(--teal), var(--rose));
+    color: #071018;
+}
+
+.practice-card {
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 24px;
+    text-align: center;
+}
+
+.disc {
+    width: 68px;
+    height: 68px;
+    display: grid;
+    place-items: center;
+    margin: 0 auto 16px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--gold), var(--rose));
+    color: #071018;
+    font-weight: 900;
+}
+
+.progress-track {
+    height: 12px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    width: 45%;
+    background: linear-gradient(90deg, var(--teal), var(--rose));
+    transition: width 0.25s ease;
+}
+
+@media (max-width: 640px) {
+    .stats {
+        grid-template-columns: 1fr;
+    }
+
+    button {
+        width: 100%;
+    }
+}

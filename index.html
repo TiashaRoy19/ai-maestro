@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Maestro</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="app-shell">
+        <section class="hero">
+            <p class="eyebrow">AI Maestro</p>
+            <h1>Practice music with levels, streaks, and AI feedback.</h1>
+            <p>A comprehensive music learning app powered by AI. Learn Violin, Guitar, or Piano with dynamic difficulty levels and daily streaks to maintain your practice progress.</p>
+        </section>
+
+        <section class="dashboard">
+            <div class="stats">
+                <div>
+                    <span id="streakCount">12</span>
+                    <small>Day Streak</small>
+                </div>
+                <div>
+                    <span id="levelCount">Lvl 4</span>
+                    <small>Intermediate</small>
+                </div>
+            </div>
+
+            <div class="instrument-selector" aria-label="Choose instrument">
+                <button class="instrument active" data-task="Practice: Vivaldi Spring - Measure 1-16">Violin</button>
+                <button class="instrument" data-task="Practice: Guitar Fundamentals">Guitar</button>
+                <button class="instrument" data-task="Practice: Piano Fundamentals">Piano</button>
+            </div>
+
+            <div class="practice-card">
+                <div class="disc">AI</div>
+                <p id="practiceTask">Practice: Vivaldi Spring - Measure 1-16</p>
+                <div class="progress-track">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+                <p id="progressText">45% to Level 5</p>
+                <button id="practiceBtn">Start AI Feedback Session</button>
+            </div>
+        </section>
+    </main>
+    <script src="app.js"></script>
+</body>
+</html>
